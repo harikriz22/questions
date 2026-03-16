@@ -1,0 +1,43 @@
+first question 
+_______
+
+Given a password, print Strong if it has at least 8 characters, otherwise print Weak.
+Input: A single string
+Output: Strong or Weak
+
+
+second question
+________
+
+Given a sentence, check if every word starts with a capital letter.
+Input: A single sentence
+Output: Yes or No
+Yes: Hello World
+No: hello World, Hello world
+
+
+question 3
+__________
+Largest Word
+Given a sentence, print the longest word in it.
+Input: A single sentence
+Output: The longest word
+Input: I love programming → Output: programmin
+
+question 4 
+_________
+matrix transpose
+
+inp--
+
+1 2 3
+4 5 6
+
+out--
+
+1 4
+2 5
+3 6
+
+
+
